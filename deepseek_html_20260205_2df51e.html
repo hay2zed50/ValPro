@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="hearts-background"></div>
+    <div class="floating-hearts"></div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-heart"></i> For My Beautiful Wife <i class="fas fa-heart"></i></h1>
+            <div class="countdown">
+                <p>Counting the moments until Valentine's Day with you</p>
+                <div id="valentine-countdown"></div>
+            </div>
+        </header>
+        
+        <main>
+            <!-- Heart Animation Container -->
+            <div class="heart-container">
+                <div class="heart-main"></div>
+                <div class="heart-beat"></div>
+                <div class="heart-pulse"></div>
+            </div>
+            
+            <!-- Personal Message -->
+            <div class="message">
+                <p class="intro">My Dearest Love,</p>
+                <p>Every day with you feels like Valentine's Day, but this year I wanted to make it extra special.</p>
+                <p>You are the most amazing woman I've ever known - your smile lights up my world, your laughter is my favorite melody, and your love is the greatest gift I've ever received.</p>
+                <p>From the moment we met, you've made every day brighter. You're not just my wife; you're my best friend, my partner in everything, and the love of my life.</p>
+                <div class="signature">
+                    <p>Forever Yours,</p>
+                    <p class="your-name">[Your Name Here]</p>
+                </div>
+            </div>
+            
+            <!-- The Proposal -->
+            <div class="proposal">
+                <h2><i class="fas fa-heart"></i> Will you be my Valentine? <i class="fas fa-heart"></i></h2>
+                <p class="sub-text">Not just for this day, but for all our days to come?</p>
+                <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">
+                        <span>YES! 💖</span>
+                        <div class="sparkles"></div>
+                    </button>
+                    <button id="no-btn" class="btn no-btn">No</button>
+                </div>
+                <p class="hint">(Hint: The "No" button will play hard to get!)</p>
+            </div>
+            
+            <!-- Memory Gallery -->
+            <div class="memories">
+                <h3>Our Beautiful Memories</h3>
+                <div class="photo-gallery">
+                    <!-- Photo placeholders - replace with your actual photos -->
+                    <div class="photo-frame">
+                        <div class="photo" style="background-color: #ffcccc;">
+                            <i class="fas fa-heart photo-placeholder"></i>
+                            <p class="photo-label">Our First Date</p>
+                        </div>
+                    </div>
+                    <div class="photo-frame">
+                        <div class="photo" style="background-color: #ffccff;">
+                            <i class="fas fa-ring photo-placeholder"></i>
+                            <p class="photo-label">Our Wedding Day</p>
+                        </div>
+                    </div>
+                    <div class="photo-frame">
+                        <div class="photo" style="background-color: #ccffcc;">
+                            <i class="fas fa-smile-beam photo-placeholder"></i>
+                            <p class="photo-label">Happy Moments</p>
+                        </div>
+                    </div>
+                    <div class="photo-frame">
+                        <div class="photo" style="background-color: #ccccff;">
+                            <i class="fas fa-star photo-placeholder"></i>
+                            <p class="photo-label">Future Adventures</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="instruction">(Add your photos by replacing the placeholder icons with actual images)</p>
+            </div>
+            
+            <!-- Love Notes -->
+            <div class="love-notes">
+                <h3>10 Reasons I Love You</h3>
+                <div class="notes-container">
+                    <div class="note">1. Your beautiful smile that brightens my day</div>
+                    <div class="note">2. The way you make me laugh even when I'm down</div>
+                    <div class="note">3. Your kindness that touches everyone around you</div>
+                    <div class="note">4. The way you understand me like no one else</div>
+                    <div class="note">5. Your strength and courage that inspire me</div>
+                    <div class="note">6. The comfort I feel when I'm with you</div>
+                    <div class="note">7. Your beautiful heart that loves so deeply</div>
+                    <div class="note">8. The future we're building together</div>
+                    <div class="note">9. Every little thing that makes you uniquely you</div>
+                    <div class="note">10. Simply because you're you, and you're mine</div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Made with <i class="fas fa-heart beating"></i> for the love of my life</p>
+            <p class="date">February 14, 2025 - Another year to celebrate our love</p>
+            <button id="music-toggle" class="music-btn">
+                <i class="fas fa-music"></i> Toggle Romance Music
+            </button>
+        </footer>
+    </div>
+    
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confetti"></div>
+    
+    <!-- Audio for Background Music -->
+    <audio id="romance-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-sunset-687.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>She Said YES! 💖</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="celebration-animation">
+                    <i class="fas fa-heart main-heart"></i>
+                    <div class="sparkle s1"></div>
+                    <div class="sparkle s2"></div>
+                    <div class="sparkle s3"></div>
+                </div>
+                <p class="celebration-text">Hooray! I'm the luckiest person in the world!</p>
+                <p>My beautiful wife has agreed to be my Valentine! 💕</p>
+                <p>This calls for a celebration! How about a romantic dinner, your favorite flowers, and all the love I can give?</p>
+                <div class="celebration-options">
+                    <button class="celebration-btn share-btn">
+                        <i class="fas fa-share-alt"></i> Share Our Love
+                    </button>
+                    <button class="celebration-btn plan-btn">
+                        <i class="fas fa-calendar-check"></i> Plan Our Date
+                    </button>
+                </div>
+                <div class="final-message">
+                    <p><i class="fas fa-quote-left"></i> I love you more than words can express. Happy Valentine's Day, my love! <i class="fas fa-quote-right"></i></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
